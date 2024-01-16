@@ -6,3 +6,8 @@
 * Community Involvement
 ## User personas
 ### New Residents or Retirees
+## Need statements
+## Call to actions
+## Content outline
+* ### Universal content
+* ### Page name
