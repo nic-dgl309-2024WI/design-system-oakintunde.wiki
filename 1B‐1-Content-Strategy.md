@@ -3,27 +3,30 @@
 * Product Sales
 * Market Development
 * Business Growth
-* Community Involvement
+* Including the community by sending the latest offers and letters
+
 ## User personas
-### New Residents or Retirees:
-Individuals who are retirees or new to Vancouver Island who want to start or improve their gardens. Those who want to embrace country living and take up gardening as a new pastime.
-### Farmers and Landscapers
-Professionals or hobbyists involved in farming, landscaping, or gardening projects. For those seeking wholesale quantities or specialized products for larger-scale projects.
-### Customers at the Farmers Market
-Those who want to shop at farmers' markets and are looking for high-quality, locally supplied gardening supplies.
-Prospective clients who might have found Outback Nursery via their involvement in farmers' markets.
+### OroOluwa:
+She is 85years old, a retiree new to Vancouver Island, and wants to start or improve her gardens.
+### OwoOluwa
+She is a 32-year-old professional and hobbyist involved in farming, landscaping, or gardening projects. She seeks wholesale quantities or specialized products for larger-scale projects.
+### OlaOluwa
+He is 45 years old and wants to shop at farmers' markets. He is looking for high-quality, locally supplied gardening supplies.
+He is a prospective client who has found Outback Nursery via their involvement in farmers' markets.
+
 ## Need statements
-* ### Expansion of Customer Base:
-The general public's increased interest in the nursery's products indicates the need to expand the consumer base beyond wholesale and landscaping clientele.
-* ### Infrastructure Development:
-Since the nursery was founded on a densely forested site, it is necessary to continuously build its infrastructure. Some examples of this development include clearing land, adding more greenhouses, and extending irrigation zones.
-* ### Adaptation to Market Demand:
-The evolution from wholesale and landscape clientele to opening to the public indicates a need to adapt to changing market demands and trends.
+* ### OroOluwa:
+OroOluwa's increased interest in the nursery's products indicates the need to expand the consumer base beyond wholesale and landscaping clientele.
+* ### OwoOluwa:
+OwoOluwa wants to buy gift certificates easily when the nursery is closed for the winter.
+* ### OlaOluwa:
+He is in need of assistance becoming acquainted with the various plant species found in the Comox Valley in order to prepare for his research report.
+
 ## Call to actions
-* Product Sales: See product details (product picture click, product name or description), Checkout to pay for the product purchased
-* Market Development: Testimonials (to encourage others to patronize), 
-* Business Growth: Follow latest products / news (social links), Reading blog posts,
-* Community Involvement: Receives latest messages through newsletter, Chat with us (email/phone), Contact Form 
+* Product Sales: See product details (product picture click, product name or description), and checkout to pay for the product purchased
+* Market Development: Testimonials (to encourage others to patronize), About us
+* Business Growth: Follow latest products and news (social links), Reading blog posts,
+* Community Involvement: Receives latest messages through newsletter, Chat with us (email or phone), Contact Form 
 
 ## Content outline
 * ### Universal content
@@ -37,7 +40,8 @@ The evolution from wholesale and landscape clientele to opening to the public in
 
 2. Footer
 * Logo
-* Navigation links
+* Contact Information (Email: [info@outbacknursery.ca](mailto:info@outbacknursery.ca), Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
+* About Us
 * Copyright
 * Social Links
 
@@ -45,7 +49,7 @@ The evolution from wholesale and landscape clientele to opening to the public in
 * Header
 * Products
 * Blogs
-* FAQs
+* Short FAQs Collapsibles
 * Gift Certificates
 * Contact
 * Photo Gallery
