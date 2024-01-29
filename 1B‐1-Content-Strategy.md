@@ -61,9 +61,14 @@ He is in need of assistance becoming acquainted with the various plant species f
 * Header
 * Product Description
 * Product Price
-* Product Categories
-* Product Subcategories
+* Related Products
 * Footer
+
+## Product Categories
+* Header
+* Product Filter Section
+* Product Listings Section
+* Product Subcategories
 
 ## Blog
 * Header
@@ -77,3 +82,8 @@ He is in need of assistance becoming acquainted with the various plant species f
 * Gift Certificate
 * Newsletter Subscription Form
 * Footer
+
+## Contact Page
+* Contact Form Section
+* Address Map
+* Contact Details Section
