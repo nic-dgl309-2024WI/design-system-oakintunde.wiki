@@ -48,14 +48,14 @@ He is in need of assistance becoming acquainted with the various plant species f
 
 ## Home page
 * Header
-* Products (few scrollable list)
-* Blogs (few blogs widgets)
-* Short FAQs Collapsibles
+* Products (scrollable section)
+* Blogs (blogs section widgets)
+* FAQs (Collapsible Section)
 * Gift Certificates with CTA
 * Contact button with CTA
-* Photo Gallery (scrollable CTA) 
-* Testimonials few list
-* Newsletter Subscription notification
+* Photo Gallery (scrollable section CTA) 
+* Testimonials Section`
+* Newsletter Subscription Section
 * Footer
 
 ## Products page
