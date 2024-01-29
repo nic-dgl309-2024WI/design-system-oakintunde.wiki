@@ -63,6 +63,7 @@ He is in need of assistance becoming acquainted with the various plant species f
 * Product Description
 * Product Price
 * Related Products
+* Product Categories
 * Footer
 
 ## Product Categories
