@@ -1,6 +1,5 @@
 
-![sectionn](https://github.com/nic-dgl309-2024WI/design-system-oakintunde/assets/144389474/1fa50256-bf2f-47ef-bd07-bc6e524785c7)
-
+![sectionn](https://github.com/nic-dgl309-2024WI/design-system-oakintunde/assets/144389474/ac043fba-d9d1-40c4-a98d-358965b719c1)
 
 
 **Generated XML SiteMap created with Free Online Sitemap Generator, www.xml-sitemaps.com**
