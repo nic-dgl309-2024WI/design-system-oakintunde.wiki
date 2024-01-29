@@ -35,6 +35,7 @@ He is in need of assistance becoming acquainted with the various plant species f
 * Home
 * About Us
 * Products
+* Promos
 * Blogs
 * Contact us
 
@@ -45,16 +46,16 @@ He is in need of assistance becoming acquainted with the various plant species f
 * Copyright
 * Social Links
 
-## Homepage
+## Home page
 * Header
-* Products
-* Blogs
+* Products (few scrollable list)
+* Blogs (few blogs widgets)
 * Short FAQs Collapsibles
-* Gift Certificates
-* Contact
-* Photo Gallery
-* Testimonials
-* Newsletter Subscription
+* Gift Certificates with CTA
+* Contact button with CTA
+* Photo Gallery (scrollable CTA) 
+* Testimonials few list
+* Newsletter Subscription notification
 * Footer
 
 ## Products page
@@ -72,16 +73,19 @@ He is in need of assistance becoming acquainted with the various plant species f
 
 ## Blog
 * Header
+* Blog List
 * Blog Title
 * Blog Description 
 * Footer
 
-## Gifts and FAQ
+## FAQ
 * Header
 * FAQ and Answers
-* Gift Certificate
 * Newsletter Subscription Form
 * Footer
+
+## Gift Certificate Page
+* Gift Certificate Information
 
 ## Contact Page
 * Contact Form Section
