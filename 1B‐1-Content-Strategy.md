@@ -60,17 +60,17 @@ He is in need of assistance becoming acquainted with the various plant species f
 
 ## Products page
 * Header
-* Product Description
-* Product Price
-* Related Products
-* Product Categories
+* Product Description Section
+* Product Price Section
+* Related Products Section
+* Product Categories Section
 * Footer
 
 ## Product Categories
 * Header
 * Product Filter Section
 * Product Listings Section
-* Product Subcategories
+* Product Subcategories Section
 
 ## Blog
 * Header
